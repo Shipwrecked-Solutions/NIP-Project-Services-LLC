@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NIP Project Services LLC — project support, coordination, and solutions tailored to your needs." />
+  <title>NIP Project Services LLC | Project Support & Solutions</title>
+  <style>
+    :root { --navy:#112638; --deep:#0a1927; --blue:#1d526b; --accent:#e6a34c; --paper:#f6f7f7; --white:#fff; --muted:#65717a; --border:#e0e5e8; --radius:14px; --shadow:0 16px 45px rgba(11,31,46,.09); }
+    * { box-sizing:border-box; }
+	html { scroll-behavior:smooth; }
+	body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--navy); background:white; line-height:1.65; }
+    a { color:inherit; text-decoration:none; }
+	button,input,textarea { font:inherit; }
+	button { cursor:pointer; }
+	.container { width:min(1160px,calc(100% - 40px)); margin:auto; }
+	.eyebrow { display:inline-block; color:#b47527; font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; font-weight:800; margin-bottom:14px; }
+	h1,h2,h3,p { margin-top:0; }
+	h1 { font-size:clamp(2.5rem,6vw,5rem); line-height:1.08; letter-spacing:-.048em; margin-bottom:22px; }
+	h2 { font-size:clamp(2rem,4vw,3.25rem); line-height:1.14; letter-spacing:-.035em; margin-bottom:20px; }
+	h3 { font-size:1.2rem; }
+	p { color:var(--muted); }
+	.btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 24px; border-radius:5px; border:2px solid transparent; font-weight:700; transition:transform .15s,background .2s; }
+	.btn:hover { transform:translateY(-2px); }
+	.btn-primary { background:var(--accent); color:#182531; }
+	.btn-outline { color:var(--white); border-color:rgba(255,255,255,.75); }
+	.btn-dark { background:var(--navy); color:white; }
+	.buttons { display:flex; flex-wrap:wrap; gap:13px; }
+    .topbar { background:var(--deep); color:#d2dae1; font-size:.81rem; padding:7px 0; }
+	.topbar .container { display:flex; justify-content:space-between; gap:15px; }
+	.header { position:sticky; top:0; z-index:50; background:white; box-shadow:0 2px 15px rgba(0,0,0,.06); }
+	.nav { min-height:78px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+	.brand { display:flex; align-items:center; gap:13px; line-height:1.12; } 
+	.logo { width: 55px; height: 55px; object-fit:cover; }
+	.brand-name { font-weight:850; font-size:1.07rem; }
+	.brand-name small { display:block; font-size:.71rem; color:var(--muted); letter-spacing:.13em; text-transform:uppercase; margin-top:4px; }
+	.nav-links { display:flex; align-items:center; gap:28px; font-size:.93rem; font-weight:700; }
+	.nav-links a:hover { color:#ae722e; }
+	.nav-links .btn { padding:9px 16px; }
+	.menu-button { display:none; background:none; border:0; font-size:1.7rem; color:var(--navy); }
+    .hero { position:relative; overflow:hidden; background:linear-gradient(115deg,rgba(9,26,41,.98) 0%,rgba(15,43,59,.93) 63%,rgba(15,43,59,.75) 100%),radial-gradient(circle at 85% 45%,#5c8192 0,transparent 40%); color:white; min-height:645px; display:flex; align-items:center; } .hero::before { content:""; position:absolute; inset:0; opacity:.1; background:repeating-linear-gradient(135deg,transparent 0 30px,#ffffff 31px,#ffffff 32px,transparent 33px 70px); transform:translateX(42%); } .hero-content { position:relative; z-index:1; padding:100px 0 115px; max-width:850px; } .hero p { color:#d4dee5; font-size:1.14rem; max-width:630px; margin-bottom:32px; } .hero .eyebrow { color:#f0b762; } .hero h1 span { color:var(--accent); } .hero-meta { position:absolute; bottom:0; left:0; right:0; background:rgba(4,17,27,.53); border-top:1px solid rgba(255,255,255,.14); } .hero-meta .container { display:flex; gap:36px; flex-wrap:wrap; padding:17px 0; color:#dde5e9; font-size:.85rem; } .hero-meta strong { color:var(--accent); margin-right:8px; }
+    section { padding:105px 0; } .section-intro { max-width:720px; margin-bottom:45px; } .about-layout { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; } .about-art { min-height:440px; border-radius:var(--radius); background:linear-gradient(135deg,#22475d,#112638); position:relative; overflow:hidden; } .about-art::after { content:"NIP"; position:absolute; font-weight:900; font-size:clamp(9rem,21vw,19rem); letter-spacing:-.12em; color:rgba(255,255,255,.055); right:6%; top:10%; } .art-line { position:absolute; height:2px; background:rgba(231,165,77,.6); transform:rotate(-35deg); width:110%; left:-4%; top:55%; } .art-card { position:absolute; bottom:30px; left:30px; right:30px; padding:25px; border-left:4px solid var(--accent); background:rgba(8,25,38,.83); color:white; font-size:1.28rem; font-weight:700; z-index:1; } .check-list { padding:0; list-style:none; margin:24px 0; } .check-list li { padding:8px 0 8px 29px; position:relative; font-weight:600; } .check-list li::before { content:"✓"; color:#af742f; position:absolute; left:0; font-weight:900; }
+    .services { background:var(--paper); } .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; } .service-card { background:white; padding:35px 30px; border:1px solid var(--border); border-radius:var(--radius); box-shadow:0 3px 10px rgba(0,0,0,.025); transition:box-shadow .2s,transform .2s; } .service-card:hover { transform:translateY(-4px); box-shadow:var(--shadow); } .icon-box { width:56px; height:56px; display:grid; place-items:center; border-radius:10px; background:#e9f0f2; color:#1d526b; font-size:1.55rem; margin-bottom:24px; } .service-card p { margin-bottom:0; }
+    .process { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; } .step { border-top:3px solid var(--accent); padding-top:20px; } .step-number { color:#b77931; font-size:2.1rem; line-height:1; font-weight:800; margin-bottom:17px; } .step p { font-size:.94rem; } .cta { padding:80px 0; background:var(--navy); color:white; } .cta-inner { display:flex; align-items:center; justify-content:space-between; gap:40px; } .cta h2 { margin-bottom:12px; } .cta p { color:#c9d4dc; margin-bottom:0; }
+    .contact-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:65px; } .contact-detail { display:flex; gap:16px; align-items:flex-start; margin:24px 0; } .contact-detail .icon-box { width:46px; height:46px; font-size:1.1rem; flex:none; margin:0; } .contact-detail strong { display:block; } .contact-detail p { margin-bottom:0; } form { background:var(--paper); padding:34px; border-radius:var(--radius); } .field-row { display:grid; grid-template-columns:1fr 1fr; gap:15px; } label { display:block; font-size:.85rem; font-weight:700; margin-bottom:7px; } input,textarea { width:100%; border:1px solid #cdd7dc; border-radius:5px; padding:12px 13px; background:#fff; color:var(--navy); } input:focus,textarea:focus { outline:2px solid #c0d5dd; } .field { margin-bottom:18px; } textarea { resize:vertical; min-height:130px; } .form-note { font-size:.81rem; margin:12px 0 0; }
+    footer { background:var(--deep); color:white; padding:35px 0; } .footer-inner { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:15px; } footer p { color:#aab9c4; font-size:.88rem; margin:0; } footer a:hover { color:var(--accent); }
+    @media(max-width:900px){ .nav-links { gap:16px; } .about-layout,.contact-grid { gap:35px; } .cards { grid-template-columns:repeat(2,1fr); } .process { grid-template-columns:repeat(2,1fr); } }
+    @media(max-width:700px){ .topbar .container { justify-content:center; } .topbar span:last-child { display:none; } .nav { min-height:68px; } .menu-button { display:block; } .nav-links { display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; align-items:stretch; gap:0; background:white; padding:10px 20px 23px; box-shadow:0 8px 18px rgba(0,0,0,.1); } .nav-links.open { display:flex; } .nav-links a { padding:12px 0; } .nav-links .btn { text-align:center; } .hero { min-height:590px; } .hero-content { padding:70px 0 125px; } .hero-meta .container { gap:10px 20px; } section { padding:70px 0; } .about-layout,.contact-grid { grid-template-columns:1fr; } .about-art { min-height:290px; order:2; } .cards,.process { grid-template-columns:1fr; } .cta-inner { align-items:flex-start; flex-direction:column; } .field-row { grid-template-columns:1fr; gap:0; } form { padding:22px; } }
+    @media(prefers-reduced-motion:reduce){ html {scroll-behavior:auto;}
+	.btn,.service-card {transition:none;} }
+  </style>
+</head>
+<body>
+  <!-- CUSTOMIZE: Replace placeholder wording, email, phone and location with the company's verified details. -->
+  <div class="topbar"><div class="container"><span>Professional Project Support &amp; Services</span><span>NIP Project Services LLC</span></div></div>
+  <header class="header"><div class="container nav">
+    <a href="#home" class="brand" aria-label="NIP Project Services LLC home"><img class="logo" src="/img/logo.png"><span class="brand-name">NIP Project Services<small>Limited Liability Company</small></span></a>
+    <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Our Approach</a><a href="#contact" class="btn btn-dark">Contact Us</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="container"><div class="hero-content">
+      <span class="eyebrow">NIP Project Services LLC</span>
+      <h1>Delivering Projects.<br /><span>Building Confidence.</span></h1>
+      <p>Dependable support, clear communication, and a practical approach to helping projects move forward. Tell us what you need—we'll help you explore the next steps.</p>
+      <div class="buttons"><a class="btn btn-primary" href="#contact">Request a Consultation</a><a class="btn btn-outline" href="#services">Explore Our Services</a></div>
+    </div></div><div class="hero-meta"><div class="container"><span><strong>01</strong> Thoughtful Planning</span><span><strong>02</strong> Clear Communication</span><span><strong>03</strong> Reliable Support</span></div></div></section>
+    <section id="about"><div class="container about-layout"><div><span class="eyebrow">About Our Company</span><h2>Focused on what matters to your project.</h2><p>NIP Project Services LLC is presented here as a professional partner for organizations and individuals seeking organized, responsive project support.</p><p><strong>Replace this sample paragraph</strong> with your company's actual history, specialties, industry experience, and service area before publishing.</p><ul class="check-list"><li>Client-centered planning</li><li>Responsive project communication</li><li>Solutions shaped around each engagement</li></ul><a class="btn btn-dark" href="#contact">Let's Talk</a></div><div class="about-art" role="img" aria-label="Abstract architectural graphic with NIP branding"><span class="art-line"></span><div class="art-card">A straightforward approach.<br />A commitment to progress.</div></div></div></section>
+    <section class="services" id="services"><div class="container"><div class="section-intro"><span class="eyebrow">What We Do</span><h2>Services designed around your goals.</h2><p>From routine repairs to full property improvements, NIP Project Services LLC provides dependable solutions for roofs, decks, interiors, storm damage, and more. Every project begins with clear communication and a practical plan tailored to your needs.</p></div><div class="cards">
+    <article class="service-card"><div class="icon-box" aria-hidden="true">⌂</div><h3>Roofing</h3><p>Address roof wear and damage with repairs and replacement work focused on protecting your home and extending the life of your roof.</p></article>
+		<article class="service-card"><div class="icon-box" aria-hidden="true">▦</div><h3>Deck Repair</h3><p>Restore worn, damaged, or unsafe deck areas with dependable repairs, including board replacement, structural reinforcement, and surface restoration for lasting outdoor use.</p></article>
+		<article class="service-card"><div class="icon-box" aria-hidden="true">⚒</div><h3>Home Remodel</h3><p>Improve your living space with thoughtful remodels that update kitchens, bathrooms, living areas, and other parts of your home for better function and lasting comfort.</p></article>
+		<article class="service-card"><div class="icon-box" aria-hidden="true">ϟ</div><h3>Storm Damage</h3><p>From hail and wind damage to fallen debris, our team provides prompt inspections and dependable repairs to restore the safety and protection of your property.</p></article>
+		<article class="service-card"><div class="icon-box" aria-hidden="true">⚙</div><h3>Renovations</h3><p>Upgrade and refresh your property with renovations focused on improved function, lasting quality, and a finished look tailored to your vision.</p></article>
+		<article class="service-card"><div class="icon-box" aria-hidden="true">▰</div><h3>Concrete Work</h3><p>Build durable, attractive surfaces with concrete services for driveways, walkways, patios, slabs, repairs, and other exterior improvements.</p></article>
+		<article class="service-card"><div class="icon-box" aria-hidden="true">💧</div><h3>Water Damage</h3><p>Address leaks, moisture, and water-related damage with prompt cleanup, repairs, and restoration to help protect your property's structure and interior.</p></article>
+	</div></div></section>
+    <section id="process"><div class="container"><div class="section-intro"><span class="eyebrow">How We Work</span><h2>A clear path from conversation to completion.</h2><p>A simple engagement process you can adapt to match your company's actual workflow.</p></div><div class="process"><div class="step"><div class="step-number">01</div><h3>Connect</h3><p>Start with a conversation about your needs, timeline, and priorities.</p></div><div class="step"><div class="step-number">02</div><h3>Assess</h3><p>Review the scope and identify how support can be most helpful.</p></div><div class="step"><div class="step-number">03</div><h3>Plan</h3><p>Define expectations, communication, and next steps.</p></div><div class="step"><div class="step-number">04</div><h3>Execute</h3><p>Move forward with organized coordination and consistent updates.</p></div></div></div></section>
+    <section class="cta"><div class="container cta-inner"><div><span class="eyebrow">Start a Conversation</span><h2>Have a project in mind?</h2><p>Connect with NIP Project Services LLC to discuss your needs.</p></div><a class="btn btn-primary" href="#contact">Get in Touch</a></div></section>
+    <section id="contact"><div class="container contact-grid"><div><span class="eyebrow">Contact</span><h2>Let's discuss your next project.</h2><p>Use the form to prepare an inquiry in your email app.</p><div class="contact-detail"><span class="icon-box" aria-hidden="true">✉</span><div><strong>Email</strong><p>damian.nipproject@gmail.com</p></div></div><div class="contact-detail"><span class="icon-box" aria-hidden="true">⌖</span><div><strong>Service Area</strong><p>Racine County</p></div></div></div>
+		<form action="https://api.web3forms.com/submit" method="POST">
+			<input type="hidden" name="access_key" value="a48a513b-24e9-49c1-862d-9ebf60f45ef1">
+			<input type="text" name="name" placeholder="Full Name "required>
+			<input type="tel" name="phone" placeholder="Phone Number">
+			<input type="email" name="email" placeholder="Email Address" required>
+			<textarea name="message" placeholder="Contact Message" required></textarea>
+			<button type="submit">Submit</button>
+		</form>
+    </div></section>
+  </main>
+  <footer><div class="container footer-inner"><div><strong>NIP Project Services LLC</strong><p>© <span id="year"></span> NIP Project Services LLC. All rights reserved.</p></div><p><a href="#home">Back to top ↑</a></p></div></footer>
+</body>
+</html>
